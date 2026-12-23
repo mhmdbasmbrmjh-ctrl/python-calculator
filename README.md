@@ -12,3 +12,9 @@
 ```bash
 python -m unittest discover -v
 ```
+## تجربة التطبيق مباشرة (Live Demo)
+https://6bzy5ktquu.streamlit.app
+
+## واجهة الويب والنشر
+- `app.py`: واجهة Streamlit التفاعلية مع سجل العمليات وتصدير `TXT` و`JSON`.
+- `requirements.txt`: قائمة الاعتمادات المطلوبة للنشر.
